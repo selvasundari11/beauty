@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Services</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: rgb(221, 163, 221);
+        color: #333;
+        padding: 20px;
+      }
+      .services-container {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      .services-header {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .services-header h1 {
+        font-size: 2.5em;
+        color: #4a2c65;
+      }
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+      }
+      .service-card {
+        background-color: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        min-height: 420px;
+        transition: transform 0.2s, box-shadow 0.2s;
+      }
+      .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      }
+      .service-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+      .service-card .card-content {
+        padding: 20px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .service-card .card-title {
+        font-size: 1.4em;
+        margin-bottom: 10px;
+        color: #4a2c65;
+      }
+      .service-card .card-desc {
+        font-size: 0.95em;
+        line-height: 1.5;
+        margin-bottom: auto;
+        color: #555;
+      }
+      .service-card .card-button {
+        margin-top: 20px;
+        text-align: center;
+      }
+      .service-card button {
+        background-color: #4a2c65;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        font-size: 1em;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+      .service-card button:hover {
+        background-color: #6a3e8c;
+      }
+      @media (max-width: 600px) {
+        .service-card img {
+          height: 150px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        src="images/bueaty_lg2-removebg-preview.png"
+        alt="Logo"
+        class="logo"
+      />
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" placeholder="Search" />
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M21 21l-4.35-4.35M10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"
+            stroke="#666"
+            stroke-width="2"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div
+        class="user-icon"
+        title="User Account"
+        onclick="window.location.href='signup.html'"
+        style="cursor: pointer"
+      >
+        <svg height="24" width="24" fill="white" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M5 21v-1a7 7 0 0 1 14 0v1" />
+        </svg>
+      </div>
+    </header>
+
+    <div class="services-container">
+      <header class="services-header">
+        <h1>Services</h1>
+      </header>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <img src="images/bride new (2).jpg" alt="Bridal Makeup" />
+          <div class="card-content">
+            <h2 class="card-title">Bridal Makeup</h2>
+            <p class="card-desc">
+              An Exceptional Bridal Makeup. Softness, Glam, And Jewelry Make
+            </p>
+            <div class="card-button">
+              <button onclick="window.location.href='bridal.html'">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="images/party n.jpg" alt="Party Makeup" />
+          <div class="card-content">
+            <h2 class="card-title">Party Makeup</h2>
+            <p class="card-desc">
+              Parties Play A Significant Role In Every Woman Life. Embrace The
+              Mood And Be Glam. Glow To Get Ready Ideally.
+            </p>
+            <div class="card-button">
+              <button onclick="window.location.href='bridal.html'">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="images/saree drap.jpg" alt="Saree Draping" />
+          <div class="card-content">
+            <h2 class="card-title">Saree Draping</h2>
+            <p class="card-desc">
+              The Ethnic And Most Prevalent Traditional Wear For Any Indian
+              Woman Is The Saree.
+            </p>
+            <div class="card-button">
+              <button onclick="window.location.href='bridal.html'">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="images/hair brid.jpg" alt="Hairstyling" />
+          <div class="card-content">
+            <h2 class="card-title">Hairstyling</h2>
+            <p class="card-desc">
+              Holding Hands With A Professional Hairstylist Is Essential Whether
+            </p>
+            <div class="card-button">
+              <button onclick="window.location.href='bridal.html'">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="images/bridel3.jpeg" alt="Bridal MakeUp Family Package" />
+          <div class="card-content">
+            <h2 class="card-title">Bridal Makeup Family Package</h2>
+            <p class="card-desc">
+              A Wedding Is An Extraordinary Occasion And The Most Anticipated
+            </p>
+            <div class="card-button">
+              <button onclick="window.location.href='bridal.html'">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="images/party n2.jpg" alt="Party Makeup Bulk Package" />
+          <div class="card-content">
+            <h2 class="card-title">Party Makeup Bulk Package</h2>
+            <p class="card-desc">
+              Makeup Adds Beauty To Life And Is An Indispensable Part Of Women’s
+              Life.
+            </p>
+            <div class="card-button">
+              <button onclick="window.location.href='bridal.html'">
+                Book Now
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li>Mission</li>
+            <li>Integrations</li>
+            <li>Features</li>
+            <li>Pricing</li>
+            <li>Industries</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Other Links</h3>
+          <ul>
+            <li>Blog</li>
+            <li>Testimonials</li>
+            <li>Privacy Policy</li>
+            <li>Cancellation and Refund</li>
+            <li>Terms of Service</li>
+          </ul>
+        </div>
+        <div class="footer-column contact-info">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>
+              <span class="icon">📍</span> 8-2-686/DR/9, Banjara Hills,
+              Hyderabad, Telangana 500034
+            </li>
+            <li><span class="icon">📞</span> +91-869-011-0011</li>
+            <li><span class="icon">✉️</span> bookingmyna@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="footer-bottom">
+        <p>© 2008 - 2025 Makeover booking service. All Rights Reserved</p>
+        <div class="social-icons">
+          <img src="images/facebook.png" alt="fb" />
+          <img src="images/instragram.png" alt="insta" />
+          <img src="images/twitter.png" alt="twitter" />
+          <img src="images/youtube.png" alt="youtube" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

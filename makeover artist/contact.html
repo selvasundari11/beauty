@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contact Section Example</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      body {
+        background: #e5daeb;
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+      .main-container {
+        max-width: 800px;
+        margin: 30px auto;
+        background: #ece1f0;
+        border-radius: 8px;
+        box-shadow: 0 0 7px #c3b3c7;
+        padding-bottom: 24px;
+      }
+      h2,
+      .heading {
+        text-align: center;
+        margin-top: 22px;
+        margin-bottom: 18px;
+        font-weight: 500;
+        letter-spacing: 1px;
+      }
+      .contact-top {
+        display: flex;
+        justify-content: space-between;
+        background: #eb71d6;
+        border-radius: 9px;
+        margin: 24px 18px 12px 18px;
+        padding: 19px 28px;
+        color: #222;
+      }
+      .contact-block {
+        flex: 1;
+        min-width: 155px;
+      }
+      .contact-block:not(:last-child) {
+        margin-right: 30px;
+      }
+      .contact-block strong {
+        font-size: 1.13em;
+        margin-bottom: 10px;
+        display: block;
+      }
+      .icon {
+        font-style: normal;
+        margin-right: 7px;
+        color: #6c238f;
+      }
+      .contact-social a {
+        margin-right: 7px;
+        color: #222;
+        font-size: 1.19em;
+        text-decoration: none;
+      }
+      .contact-bottom {
+        margin: 16px 18px 0 18px;
+      }
+      .reach-us {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        align-items: flex-start;
+      }
+      .form-container {
+        flex: 1;
+        min-width: 230px;
+      }
+      .form-row {
+        display: flex;
+        gap: 6px;
+      }
+      .form-col {
+        flex: 1;
+      }
+      .contact-label {
+        font-size: 0.98em;
+        margin-bottom: 2px;
+        color: #262626;
+      }
+      .contact-input,
+      .contact-textarea {
+        width: 100%;
+        background: none;
+        border: none;
+        border-bottom: 2px solid #292929;
+        margin-bottom: 16px;
+        font-size: 1em;
+        padding: 3px 2px;
+        outline: none;
+      }
+      .contact-textarea {
+        resize: vertical;
+        min-height: 38px;
+        max-height: 90px;
+      }
+      .contact-btn {
+        background: #6c238f;
+        color: #fff;
+        border: none;
+        border-radius: 3px;
+        padding: 8px 25px;
+        font-size: 1em;
+        cursor: pointer;
+        margin-top: 4px;
+      }
+      .contact-btn:hover {
+        background: #5c236c;
+      }
+      .map-img {
+        margin-left: 16px;
+        min-width: 185px;
+        max-width: 230px;
+        border-radius: 12px;
+        object-fit: cover;
+        border: 4px solid #fff;
+      }
+      .social-icons img {
+        width: 22px;
+        margin: 0 5px;
+      }
+      @media (max-width: 700px) {
+        .contact-top,
+        .reach-us {
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+        }
+        .map-img {
+          margin: 15px 0 0 0;
+          max-width: 99%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        src="images/bueaty_lg2-removebg-preview.png"
+        alt="Logo"
+        class="logo"
+      />
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" placeholder="Search" />
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M21 21l-4.35-4.35M10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"
+            stroke="#666"
+            stroke-width="2"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div
+        class="user-icon"
+        title="User Account"
+        onclick="window.location.href='signup.html'"
+        style="cursor: pointer"
+      >
+        <svg height="24" width="24" fill="white" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M5 21v-1a7 7 0 0 1 14 0v1" />
+        </svg>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <div class="heading">CONTACT</div>
+      <div class="contact-top">
+        <div class="contact-block">
+          <strong>Address</strong>
+          <div>
+            <span class="icon">&#x1F4CD;</span>
+            8-2-686/DR/9, Banjara Hills,<br />
+            Hyderabad, Telangana 500034
+          </div>
+        </div>
+        <div class="contact-block">
+          <strong>Contact</strong>
+          <div>
+            <span class="icon">&#x260E;</span>
+            Phone: 0767410 83778
+          </div>
+          <div>
+            <span class="icon">&#x2709;</span>
+            Email: Bookingmyma@gmail.com
+          </div>
+          <div class="social-icons" style="margin-top: 5px">
+            <img src="images/facebook.png" alt="fb" />
+            <img src="images/twitter.png" alt="twitter" />
+            <img src="images/linkedin.png" alt="insta" />
+            <img src="images/youtube.png" alt="youtube" />
+          </div>
+        </div>
+        <div class="contact-block">
+          <strong>Business Hours</strong>
+          <div>
+            <span class="icon">&#x23F0;</span>Mon - Fri&nbsp;&nbsp; 9:00 AM –
+            5:00 PM
+          </div>
+          <div>
+            <span class="icon">&#x23F0;</span>Saturday&nbsp;&nbsp; 8:00 AM –
+            4:00 PM
+          </div>
+          <div><span class="icon">&#x1F534;</span>Sunday&nbsp;&nbsp;Closed</div>
+        </div>
+      </div>
+      <div class="contact-bottom">
+        <div style="text-align: center; margin-bottom: 13px">
+          <strong>Reach Us</strong>
+        </div>
+        <div class="reach-us">
+          <form
+            class="form-container"
+            id="contactForm"
+            autocomplete="off"
+            onsubmit="return submitContactForm();"
+          >
+            <div class="form-row">
+              <div class="form-col">
+                <label class="contact-label">First Name</label>
+                <input
+                  type="text"
+                  class="contact-input"
+                  name="firstname"
+                  required
+                />
+              </div>
+              <div class="form-col">
+                <label class="contact-label">Last Name</label>
+                <input type="text" class="contact-input" name="lastname" />
+              </div>
+            </div>
+            <label class="contact-label">Email*</label>
+            <input type="email" class="contact-input" name="email" required />
+            <label class="contact-label">Message</label>
+            <textarea
+              class="contact-textarea"
+              name="message"
+              required
+            ></textarea>
+            <button class="contact-btn" type="submit">Send</button>
+          </form>
+          <img src="images/googlemap.jpeg" alt="map" class="map-img" />
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li>Mission</li>
+            <li>Integrations</li>
+            <li>Features</li>
+            <li>Pricing</li>
+            <li>Industries</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Other Links</h3>
+          <ul>
+            <li>Blog</li>
+            <li>Testimonials</li>
+            <li>Privacy Policy</li>
+            <li>Cancellation and Refund</li>
+            <li>Terms of Service</li>
+          </ul>
+        </div>
+        <div class="footer-column contact-info">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>
+              <span class="icon">📍</span> 8-2-686/DR/9, Banjara Hills,
+              Hyderabad, Telangana 500034
+            </li>
+            <li><span class="icon">📞</span> +91-869-011-0011</li>
+            <li><span class="icon">✉️</span> bookingmyna@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="footer-bottom">
+        <p>© 2008 - 2025 Makeover booking service. All Rights Reserved</p>
+        <div class="social-icons">
+          <img src="images/facebook.png" alt="fb" />
+          <img src="images/instragram.png" alt="insta" />
+          <img src="images/twitter.png" alt="twitter" />
+          <img src="images/youtube.png" alt="youtube" />
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function submitContactForm() {
+        var form = document.getElementById("contactForm");
+        var first = form.firstname.value.trim();
+        var email = form.email.value.trim();
+        if (!first || !email) {
+          alert("Please fill all required fields!");
+          return false;
+        }
+        alert("Thank you, " + first + ". Your message is sent.");
+        form.reset();
+        return false; // Prevent page refresh
+      }
+    </script>
+  </body>
+</html>

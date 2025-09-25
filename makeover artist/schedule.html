@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Schedule Your Service</title>
+    <style>
+      body {
+        background: #ead9e7;
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .schedule-container {
+        background: #fff;
+        max-width: 700px;
+        margin: 40px auto;
+        padding: 36px 26px 30px 26px;
+        border-radius: 8px;
+        box-shadow: 0 4px 18px #0001;
+      }
+
+      .back-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 18px;
+      }
+      .back-arrow {
+        font-size: 1.2em;
+        margin-right: 3px;
+      }
+      .back-text {
+        font-size: 1em;
+        color: #333;
+      }
+
+      .main-title {
+        text-align: center;
+        font-size: 1.35em;
+        font-weight: 700;
+        margin: 16px 0 8px 0;
+      }
+
+      .subtitle {
+        text-align: center;
+        color: #444;
+        font-size: 0.97em;
+        margin-bottom: 40px;
+      }
+
+      .schedule-layout {
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid #cfcfcf;
+        margin-top: 10px;
+        padding-top: 26px;
+        gap: 18px;
+      }
+
+      .schedule-section {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-width: 180px;
+        border-right: 1px solid #cfcfcf;
+        padding: 0 14px;
+      }
+      .schedule-section:last-child {
+        border-right: none;
+      }
+
+      .section-title {
+        font-weight: 600;
+        font-size: 1.05em;
+        margin-bottom: 16px;
+        text-align: center;
+      }
+
+      .section-content {
+        margin-bottom: 18px;
+        font-size: 0.98em;
+        color: #444;
+        text-align: center;
+      }
+
+      .primary-btn {
+        margin: 0 0 2px 0;
+        padding: 10px 0;
+        width: 170px;
+        background: #8d89ea;
+        color: #fff;
+        font-weight: 600;
+        border: none;
+        border-radius: 5px;
+        font-size: 1em;
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+      .primary-btn:hover {
+        background: #675fc8;
+      }
+
+      @media (max-width: 750px) {
+        .schedule-layout {
+          flex-direction: column;
+          gap: 36px;
+          padding-top: 18px;
+        }
+        .schedule-section {
+          border-right: none;
+          padding-bottom: 14px;
+          min-width: unset;
+          border-bottom: 1px solid #cfcfcf;
+        }
+        .schedule-section:last-child {
+          border-bottom: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="schedule-container">
+      <div class="back-row">
+        <span class="back-arrow">&#8592;</span>
+        <span class="back-text">Back</span>
+      </div>
+      <h2 class="main-title">Schedule Your Service</h2>
+      <div class="subtitle">
+        Check Out Our Availability And Book The Date And Time That Works For You
+      </div>
+      <div class="schedule-layout">
+        <div class="schedule-section">
+          <div class="section-title">Select A Date And Time</div>
+        </div>
+        <div class="schedule-section">
+          <div class="section-title">India Standard Time (IST)</div>
+          <div class="section-content availability">
+            Availability For Sunday 11 May<br />
+            No Availability
+          </div>
+          <button class="primary-btn" onclick="openSchedulePage()">
+            Check Next Availability
+          </button>
+        </div>
+        <div class="schedule-section">
+          <div class="section-title">Service Details</div>
+          <div class="section-content service-details">
+            Bridal Makeup Luxury Package<br />
+            Rs 25000 Negotiable
+          </div>
+          <button class="primary-btn">Request To Book</button>
+        </div>
+      </div>
+    </div>
+    <script>
+      function openSchedulePage() {
+        window.location.href = "scheduleyourservice.html"; // path to your schedule page
+      }
+    </script>
+  </body>
+</html>

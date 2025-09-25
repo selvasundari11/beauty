@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Client Details Booking Form</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      body {
+        background: #f5f5fa;
+        font-family: Arial, sans-serif;
+        margin: 0;
+      }
+
+      .container {
+        display: flex;
+        max-width: 900px;
+        margin: 2rem auto;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px #ddd;
+        padding: 32px;
+      }
+      .main-form {
+        flex: 2;
+        margin-right: 40px;
+      }
+      .side-panel {
+        flex: 1;
+        background: #f1f1f8;
+        padding: 25px;
+        border-radius: 7px;
+      }
+      .form-header {
+        font-size: 1.3em;
+        margin-bottom: 10px;
+      }
+      label,
+      input,
+      textarea {
+        display: block;
+        width: 100%;
+        margin-bottom: 14px;
+      }
+      input,
+      textarea {
+        padding: 7px;
+        border: 1px solid #aaa;
+        border-radius: 3px;
+        font-size: 15px;
+      }
+      .small-link {
+        background: #f4f4f4;
+        padding: 7px;
+        display: inline-block;
+        margin-bottom: 15px;
+        border-radius: 3px;
+        font-size: 14px;
+      }
+      .small-link a {
+        color: #573057;
+        text-decoration: underline;
+      }
+      .side-panel .booking-details {
+        margin-bottom: 18px;
+      }
+      .side-panel .book-btn {
+        background: #5c339a;
+        color: #fff;
+        border: none;
+        padding: 10px;
+        border-radius: 5px;
+        font-size: 16px;
+        width: 100%;
+        cursor: pointer;
+      }
+      .side-panel .book-btn:hover {
+        background: #573057;
+      }
+      .side-panel .note {
+        font-size: 13px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        src="images/bueaty_lg2-removebg-preview.png"
+        alt="Logo"
+        class="logo"
+      />
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" placeholder="Search" />
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M21 21l-4.35-4.35M10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"
+            stroke="#666"
+            stroke-width="2"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div
+        class="user-icon"
+        title="User Account"
+        onclick="window.location.href='signup.html'"
+        style="cursor: pointer"
+      >
+        <svg height="24" width="24" fill="white" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M5 21v-1a7 7 0 0 1 14 0v1" />
+        </svg>
+      </div>
+    </header>
+
+    <div class="container">
+      <form class="main-form" id="bookingForm">
+        <div class="form-header">Client Details</div>
+        <div class="small-link">
+          Already Have An Account? <a href="#">Log In For Faster Booking</a>
+        </div>
+        <label>Name*</label>
+        <input type="text" name="name" required />
+        <label>Email*</label>
+        <input type="email" name="email" required />
+        <label>Phone Number*</label>
+        <input type="tel" name="phone" required placeholder="+91" />
+        <label> Apt / Floor No.</label>
+        <input type="text" name="apt" />
+        <label>City*</label>
+        <input type="text" name="city" required />
+        <label>State*</label>
+        <input type="text" name="state" required />
+        <label>Add Your Message</label>
+        <textarea name="message"></textarea>
+      </form>
+      <aside class="side-panel">
+        <div class="booking-details">
+          <strong>Booking Details</strong><br />
+          Bridal Makeup Luxury Package<br />
+          Rs.25000 Negotiable<br />
+          <span><b>12 May 2025 at 2:30 AM </b> </span><br />
+          <span
+            >Client's Place
+            <p>Admin</p>
+            <p>8 Hr</p> </span
+          ><br />
+          <hr />
+          <strong>Payment Details</strong><br />
+          Rs.25000 Negotiable<br />
+          <hr />
+        </div>
+        <div class="note">
+          By Completing Your Booking, You Agree To Receive Related SMS
+          Notifications.
+        </div>
+        <button class="book-btn" type="button" onclick="submitForm()">
+          Book Now
+        </button>
+      </aside>
+    </div>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li>Mission</li>
+            <li>Integrations</li>
+            <li>Features</li>
+            <li>Pricing</li>
+            <li>Industries</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Other Links</h3>
+          <ul>
+            <li>Blog</li>
+            <li>Testimonials</li>
+            <li>Privacy Policy</li>
+            <li>Cancellation and Refund</li>
+            <li>Terms of Service</li>
+          </ul>
+        </div>
+        <div class="footer-column contact-info">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>
+              <span class="icon">📍</span> 8-2-686/DR/9, Banjara Hills,
+              Hyderabad, Telangana 500034
+            </li>
+            <li><span class="icon">📞</span> +91-869-011-0011</li>
+            <li><span class="icon">✉️</span> bookingmyna@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="footer-bottom">
+        <p>© 2008 - 2025 Makeover booking service. All Rights Reserved</p>
+        <div class="social-icons">
+          <img src="images/facebook.png" alt="fb" />
+          <img src="images/instragram.png" alt="insta" />
+          <img src="images/twitter.png" alt="twitter" />
+          <img src="images/youtube.png" alt="youtube" />
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function submitForm() {
+        var form = document.getElementById("bookingForm");
+        // Very simple action: Show an alert with Name
+        var name = form.elements["name"].value;
+        if (name === "") {
+          alert("Please enter your Name!");
+        } else {
+          alert("Booking submitted! Thank you, " + name);
+          form.reset();
+        }
+      }
+    </script>
+  </body>
+</html>

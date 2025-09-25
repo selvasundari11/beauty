@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bridal Makeup & Styling</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <img
+        src="images/bueaty_lg2-removebg-preview.png"
+        alt="Logo"
+        class="logo"
+      />
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" placeholder="Search" />
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M21 21l-4.35-4.35M10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"
+            stroke="#666"
+            stroke-width="2"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+      <div
+        class="user-icon"
+        title="User Account"
+        onclick="window.location.href='signup.html'"
+        style="cursor: pointer"
+      >
+        <svg height="24" width="24" fill="white" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M5 21v-1a7 7 0 0 1 14 0v1" />
+        </svg>
+      </div>
+    </header>
+
+    <section class="hero-section">
+      <div class="hero-text">
+        <h1>Quality Bridal Makeup & Hair Styling Services</h1>
+        <p>
+          Certified Professionals To Cater Your Bridal Makeup & Hairstyling
+          Needs
+        </p>
+        <button class="btn-primary" onclick="requestQuote()">
+          Request Quote ➔
+        </button>
+      </div>
+      <div class="hero-image">
+        <img
+          src="images/face2-removebg-preview.png"
+          alt="Hero Image"
+          style="width: 100%; height: 100%; border-radius: 8px"
+        />
+      </div>
+    </section>
+
+    <section class="services-grid">
+      <div class="service-card">
+        <div class="service-title">BRIDAL MAKEUP</div>
+        <button class="service-book-btn" onclick="bookNow('Bridal Makeup')">
+          BOOK NOW
+        </button>
+      </div>
+      <div class="service-card">
+        <img src="images/bridel2.jpeg" alt="Bridal Makeup Image" />
+      </div>
+      <div class="service-card">
+        <div class="service-title">PARTY MAKEUP</div>
+        <button class="service-book-btn" onclick="bookNow('Bridal Makeup')">
+          BOOK NOW
+        </button>
+      </div>
+      <div class="service-card">
+        <img src="images/party w2.jpg" alt="Party Makeup Image" />
+      </div>
+      <div class="service-card">
+        <div class="service-title">HAIR STYLING</div>
+        <button class="service-book-btn" onclick="bookNow('Bridal Makeup')">
+          BOOK NOW
+        </button>
+      </div>
+      <div class="service-card">
+        <img src="images/hairst.jpg" alt="Hair Styling Image" />
+      </div>
+      <div class="service-card">
+        <div class="service-title">SAREE DRAPING</div>
+        <button class="service-book-btn" onclick="bookNow('Bridal Makeup')">
+          BOOK NOW
+        </button>
+      </div>
+      <div class="service-card">
+        <img src="images/saree drap.jpg" alt="Hair Styling Image" />
+      </div>
+    </section>
+
+    <section class="why-choose-us">
+      <div class="why-choose-image">
+        <img
+          src="images/makeover-removebg-preview.png"
+          alt="Why Choose Us Image"
+          style="width: 100%; height: 100%; border-radius: 6px"
+        />
+      </div>
+      <div class="why-choose-text">
+        <h2>Why Choose Us ?</h2>
+        <ul>
+          <li>Industry Standard Quality Products</li>
+          <li>
+            Bridal Makeup And Hairstyling Services Provided By Friendly
+            Certified Professionals With Advanced Techniques
+          </li>
+          <li>
+            Certified Bridal Makeup And Hairstyling Professionals At Affordable
+            Budgets
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="packages-section">
+      <div class="package">
+        <h2>Bridal Makeup Luxury Package</h2>
+        <p>Indulge in Bridal Elegance: Experience Our Luxury Makeup Package!</p>
+        <p>⏰ 8 Hr</p>
+        <p>Rs 25000 Negotiable</p>
+        <button class="btn-primary" onclick="goToBridalPage()">
+          Request To Book
+        </button>
+      </div>
+      <div class="package">
+        <h2>Bridal Makeup Premium Package</h2>
+        <p>Indulge in Bridal Elegance: Experience Our Luxury Makeup Package!</p>
+        <p>⏰ 6 Hr</p>
+        <p>Rs 20000 Negotiable</p>
+        <button class="btn-primary" onclick="goToBridalPage()">
+          Request To Book
+        </button>
+      </div>
+    </section>
+
+    <section class="reviews-section">
+      <div class="review">
+        <div class="rating">4.7 ★★★★★</div>
+        <b>Google Overall Rating</b>
+        <p>Booking Myna</p>
+      </div>
+      <div class="review">
+        <div class="initial">M</div>
+        <b>Manoj Ponda</b>
+        <div class="stars">★★★★★</div>
+        <p>Very Quick Response With Good Artist</p>
+      </div>
+      <div class="review">
+        <div class="initial">S</div>
+        <b>Shanvi Sharav</b>
+        <div class="stars">★★★★★</div>
+        <p>Very Quick Response With Good Artist</p>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Services</h3>
+          <ul>
+            <li>Mission</li>
+            <li>Integrations</li>
+            <li>Features</li>
+            <li>Pricing</li>
+            <li>Industries</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Other Links</h3>
+          <ul>
+            <li>Blog</li>
+            <li>Testimonials</li>
+            <li>Privacy Policy</li>
+            <li>Cancellation and Refund</li>
+            <li>Terms of Service</li>
+          </ul>
+        </div>
+        <div class="footer-column contact-info">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>
+              <span class="icon">📍</span> 8-2-686/DR/9, Banjara Hills,
+              Hyderabad, Telangana 500034
+            </li>
+            <li><span class="icon">📞</span> +91-869-011-0011</li>
+            <li><span class="icon">✉️</span> bookingmyna@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="footer-bottom">
+        <p>© 2008 - 2025 Makeover booking service. All Rights Reserved</p>
+        <div class="social-icons">
+          <img src="images/facebook.png" alt="fb" />
+          <img src="images/instragram.png" alt="insta" />
+          <img src="images/twitter.png" alt="twitter" />
+          <img src="images/youtube.png" alt="youtube" />
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      function requestQuote() {
+        alert("Request quote button clicked!");
+      }
+      function bookNow(service) {
+        if (service === "Bridal Makeup") {
+          window.location.href = "bridal.html"; // navigates to bridal.html page
+        } else {
+          alert("Booking for " + service + " service!");
+        }
+      }
+
+      function requestQuote() {
+        window.location.href = "bridal.html"; // Replace with your bridal page URL or file path
+      }
+      function goToBridalPage() {
+        window.location.href = "bridal.html"; // Change this to your page path
+      }
+    </script>
+  </body>
+</html>

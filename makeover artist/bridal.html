@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bridal Packages</title>
+    <style>
+      body {
+        background: #ead9e7;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      .container {
+        background: #fff;
+        margin: 40px auto;
+        max-width: 900px;
+        padding: 30px 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 20px #0001;
+      }
+      .title {
+        text-align: center;
+        margin: 0 0 20px 0;
+        letter-spacing: 1px;
+      }
+      .tab-nav {
+        display: flex;
+        border-bottom: 1px solid #ccc;
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 30px;
+      }
+      .tab {
+        background: none;
+        border: none;
+        padding: 12px 18px;
+        font-weight: 500;
+        font-size: 1rem;
+        color: #222;
+        cursor: pointer;
+        border-bottom: 3px solid transparent;
+        transition: border-color 0.2s;
+      }
+      .tab.active {
+        border-bottom: 3px solid #d16caf;
+        color: #d16caf;
+      }
+      .packages {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+      }
+      .card {
+        display: flex;
+        align-items: center;
+        border-top: 1px solid #eee;
+        padding: 18px 0;
+      }
+      .card-img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        margin-right: 28px;
+        border-radius: 6px;
+        background: #ccc;
+      }
+      .card-info {
+        flex: 1;
+      }
+      .card-info h3 {
+        margin: 0 0 6px 0;
+        font-size: 1.15rem;
+      }
+      .card-info p {
+        margin: 0 0 8px 0;
+        color: #555;
+        font-size: 0.96rem;
+      }
+      .details {
+        display: block;
+        color: #222;
+        margin-bottom: 2px;
+        font-weight: 500;
+      }
+      .book-btn {
+        padding: 11px 30px;
+        background: #8d297b;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .book-btn:hover {
+        background: #b546a9;
+      }
+      @media (max-width: 600px) {
+        .container {
+          padding: 12px 4px;
+        }
+        .card {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 13px;
+        }
+        .card-img {
+          margin-bottom: 10px;
+          margin-right: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="title">BRIDAL PACKAGES</h2>
+      <nav class="tab-nav">
+        <button class="tab" onclick="showTab('party')">ALL SERVICES</button>
+        <button class="tab active" onclick="showTab('bridal')">
+          BRIDAL PACKAGES
+        </button>
+        <button class="tab" onclick="showTab('party')">
+          PARTY MAKEUP PACKAGES
+        </button>
+        <button class="tab" onclick="showTab('saree')">SAREE DRAPING</button>
+        <button class="tab" onclick="showTab('hair')">HAIRSTYLING</button>
+      </nav>
+      <div class="packages" id="bridal">
+        <div class="card">
+          <img
+            src="images/face1-removebg-preview.png"
+            alt="Luxury Bridal Package"
+            class="card-img"
+          />
+          <div class="card-info">
+            <h3>Bridal Makeup Luxury Package</h3>
+            <p>
+              Indulge In Bridal Elegance: Experience Our Luxury Makeup Package!
+            </p>
+            <span class="details">8 Hr</span>
+            <span class="details">Rs 25000 Negotiable</span>
+          </div>
+          <button class="book-btn" onclick="openServicePage()">BOOK NOW</button>
+        </div>
+        <div class="card">
+          <img
+            src="images/face2-removebg-preview.png"
+            alt="Premium Bridal Package"
+            class="card-img"
+          />
+          <div class="card-info">
+            <h3>Bridal Makeup Premium Package</h3>
+            <p>
+              Unleash Your Bridal Beauty: Experience The Premium Makeup Package!
+            </p>
+            <span class="details">6 Hr</span>
+            <span class="details">Rs 18000 Negotiable</span>
+          </div>
+          <button class="book-btn" onclick="openServicePage()">BOOK NOW</button>
+        </div>
+        <div class="card">
+          <img
+            src="images/bridel6.jpg"
+            alt="Basic Bridal Package"
+            class="card-img"
+          />
+          <div class="card-info">
+            <h3>Basic Bridal Makeup Package</h3>
+            <p>Simply Beautiful: Discover Our Basic Bridal Makeup Package!</p>
+            <span class="details">2 Hr</span>
+            <span class="details">Rs 12000 Negotiable</span>
+          </div>
+          <button class="book-btn" onclick="openServicePage()">BOOK NOW</button>
+        </div>
+      </div>
+      <!-- Additional tab content can be added using similar structure for party, saree, and hair -->
+    </div>
+    <script>
+      function openServicePage() {
+        window.location.href = "schedule.html"; // Replace with actual page URL
+      }
+    </script>
+  </body>
+</html>
